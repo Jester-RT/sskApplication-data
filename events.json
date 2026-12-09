@@ -1,25 +1,6 @@
 {
-  "generatedAt": "2026-12-08T17:31:25.173Z",
+  "generatedAt": "2026-12-09T19:49:24.900Z",
   "events": [
-    {
-      "id": "6aef070df1031b7f4188abd6",
-      "title": "Children and Beginners",
-      "excerpt": "It is a great introduction to Karate, and training up to 5th Kyu (Yellow Belt). Grades and Adults are welcome in the beginners session. New to Karate? Wondering what to wear? Read the Frequently Asked Questions for more information.",
-      "description": [
-        "A great introduction to Karate, and training up to 5th Kyu (Yellow Belt).",
-        "Grades and Adults are welcome in the beginners session.",
-        "New to Karate? Wondering what to wear? Read the Frequently Asked Questions for more information."
-      ],
-      "imageUrl": "https://images.squarespace-cdn.com/content/v1/625d9396e1254f12dd7ca848/0d4c41b1-429d-4ec5-bd77-7953e062cffe/event-children-training-06.jpg",
-      "startDate": "2026-12-09T18:30:00.734Z",
-      "endDate": "2026-12-09T19:30:00.734Z",
-      "location": {
-        "title": "Stafford Shotokan Karate - Stafford Rangers",
-        "line1": "Astonfields Road",
-        "line2": "Stafford, England, ST16 3UF"
-      },
-      "url": "https://www.staffordshotokankarate.co.uk/calendar/event-one-4rdkt-dmsas-pxazw-lmmjk-7tn6b-dfzfl-zd9d9-l98py-cgwjr-ggpcx-p8333-kxn6t-k3l6c-prhdw-7cncs-hxhkx-k3x3c-7sbhl-ww7lh-zk28h-2fl4t-dk94e-z5krk-2ms76-pp4jw-kx4t6-lk9fh"
-    },
     {
       "id": "6aef071063b80c7df5b6dc19",
       "title": "Grades and Adults",
